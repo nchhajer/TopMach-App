@@ -1,0 +1,7 @@
+{
+  "name": "TOPMACH - Dealer Order Portal",
+  "description": "A construction machinery ordering platform for Indian dealers with integrated order tracking, GST details management, and admin controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
